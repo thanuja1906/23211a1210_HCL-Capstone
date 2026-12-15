@@ -129,6 +129,6 @@ python -m pytest tests/test_pipeline.py -v
 ## Author
 Thanuja Apuri
 
-GitHub: thanuja1906
+- GitHub: [@thanuja1906](https://github.com/thanuja1906)
 
 Project: Large-Scale E-Commerce Data Analysis Using PySpark
