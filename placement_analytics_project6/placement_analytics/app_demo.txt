@@ -1,0 +1,159 @@
+Running pipeline ... (about 30-60 seconds)
+Pipeline finished. Reports refreshed.
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: 
+=== Overall placement summary ===
++--------------+-----------------+----------------+------------------+---------------+--------------------+-------------------------+
+|total_students|eligible_students|students_applied|total_applications|students_placed|placement_pct_of_all|placement_pct_of_eligible|
++--------------+-----------------+----------------+------------------+---------------+--------------------+-------------------------+
+|200           |135              |150             |294               |45             |22.5                |33.33                    |
++--------------+-----------------+----------------+------------------+---------------+--------------------+-------------------------+
+
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: 
+=== Department-wise placement summary ===
++----------+--------------+--------+------+--------+--------------+------------------+
+|department|total_students|eligible|placed|avg_cgpa|avg_assessment|placement_rate_pct|
++----------+--------------+--------+------+--------+--------------+------------------+
+|UNKNOWN   |1             |0       |1     |6.1     |70.33         |100.0             |
+|IT        |37            |25      |11    |7.62    |69.94         |29.73             |
+|ECE       |44            |34      |12    |7.47    |67.01         |27.27             |
+|CIVIL     |38            |26      |8     |7.37    |71.11         |21.05             |
+|MECH      |39            |22      |7     |7.41    |64.14         |17.95             |
+|CSE       |41            |28      |6     |7.55    |68.43         |14.63             |
++----------+--------------+--------+------+--------+--------------+------------------+
+
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: How many companies (N)? [3]: 
+=== Top 2 companies ===
++-----------------+-----------------+-----------+------------+--------+------------------+
+|company_name     |job_role         |package_lpa|applications|selected|selection_rate_pct|
++-----------------+-----------------+-----------+------------+--------+------------------+
+|Helix Electronics|Embedded Engineer|5.0        |45          |10      |22.22             |
+|Nimbus Cloud     |Cloud Engineer   |8.0        |40          |8       |20.0              |
++-----------------+-----------------+-----------+------------+--------+------------------+
+
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: Student ID or name: +----------+------------+----------+----+--------+---------+----------------+--------+
+|student_id|name        |department|cgpa|backlogs|avg_score|assessment_taken|eligible|
++----------+------------+----------+----+--------+---------+----------------+--------+
+|S0023     |Student_0023|CIVIL     |7.06|0       |88.33    |true            |true    |
++----------+------------+----------+----+--------+---------+----------------+--------+
+
+Applications:
++----------+-------------+-----------------+-----------+--------+----------------+----------------------+
+|student_id|company_name |job_role         |package_lpa|status  |application_date|meets_company_criteria|
++----------+-------------+-----------------+-----------+--------+----------------+----------------------+
+|S0023     |Orion Systems|Software Engineer|6.0        |Selected|2026-09-05      |true                  |
++----------+-------------+-----------------+-----------+--------+----------------+----------------------+
+
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: Student ID or name: No student found for 'zzz'.
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: Student ID or name: +----------+------------+----------+----+--------+---------+----------------+--------+
+|student_id|name        |department|cgpa|backlogs|avg_score|assessment_taken|eligible|
++----------+------------+----------+----+--------+---------+----------------+--------+
+|S0001     |Student_0001|CSE       |5.12|0       |50.33    |true            |false   |
++----------+------------+----------+----+--------+---------+----------------+--------+
+
+This student has no valid applications.
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: 
+SQL console. Tables: students, applications, companies. Type 'back' to return.
+sql> +----------+---+
+|department|n  |
++----------+---+
+|ECE       |44 |
+|CSE       |41 |
+|MECH      |39 |
+|CIVIL     |38 |
+|IT        |37 |
+|UNKNOWN   |1  |
++----------+---+
+
+sql> Only SELECT queries are allowed.
+sql> 
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: Invalid choice, please enter a number from the menu.
+
+================ PLACEMENT ANALYTICS ================
+ 1. Overall summary             6. Month-wise trend
+ 2. Department-wise summary     7. Search student (ID or name)
+ 3. Company-wise summary        8. Eligible students not applied
+ 4. Top-N companies             9. Data-quality report
+ 5. Top students per department 10. Quarantined applications
+ 11. Run Spark SQL query        12. Refresh (re-run pipeline)
+ 0. Exit
+======================================================
+Choose an option: 

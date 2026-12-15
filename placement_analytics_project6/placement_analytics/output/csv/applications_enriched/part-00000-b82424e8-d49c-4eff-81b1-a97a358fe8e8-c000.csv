@@ -1,0 +1,295 @@
+application_id,student_id,department,company_id,company_name,job_role,package_lpa,status,application_date,cgpa,backlogs,avg_score,meets_company_criteria
+A00267,S0002,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-11-09,8.54,0,48.67,true
+A00288,S0006,CSE,C01,Orion Systems,Software Engineer,6.0,Applied,2026-10-09,8.64,0,80.0,true
+A00289,S0006,CSE,C05,Granite Infra,Site Engineer,4.2,Applied,2026-11-07,8.64,0,80.0,true
+A00120,S0008,CSE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-09-08,5.45,0,65.33,false
+A00009,S0011,CIVIL,C05,Granite Infra,Site Engineer,4.2,Applied,2026-08-22,6.41,0,74.0,true
+A00003,S0012,CIVIL,C01,Orion Systems,Software Engineer,6.0,Selected,2026-09-27,5.92,0,86.0,false
+A00005,S0012,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Shortlisted,2026-11-21,5.92,0,86.0,false
+A00195,S0016,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-10-01,7.92,0,65.33,true
+A00128,S0018,IT,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-10-01,9.05,1,66.0,true
+A00216,S0026,ECE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-11-06,8.8,0,79.67,true
+A00089,S0027,MECH,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-11-04,6.83,3,66.67,false
+A00088,S0027,MECH,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-09-26,6.83,3,66.67,false
+A00262,S0031,CSE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-09-26,,2,63.67,false
+A00127,S0033,IT,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-10-18,9.04,0,60.67,true
+A00126,S0033,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-11-29,9.04,0,60.67,true
+A00175,S0036,IT,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-11-25,6.15,0,78.33,false
+A00122,S0037,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-28,5.41,0,59.67,false
+A00240,S0039,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-27,5.79,0,61.67,false
+A00286,S0040,MECH,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-09-05,9.63,2,50.33,true
+A00232,S0045,UNKNOWN,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-08-05,6.1,2,70.33,false
+A00153,S0058,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-09-18,5.79,0,70.33,false
+A00022,S0065,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-10-22,7.86,0,76.33,true
+A00190,S0067,CIVIL,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-08-25,7.85,0,81.0,true
+A00168,S0068,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Applied,2026-11-19,7.71,0,64.67,true
+A00139,S0073,CSE,C01,Orion Systems,Software Engineer,6.0,Applied,2026-10-14,7.58,0,67.0,true
+A00140,S0073,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-11-24,7.58,0,67.0,true
+A00260,S0086,ECE,C01,Orion Systems,Software Engineer,6.0,Selected,2026-11-03,7.62,1,46.0,false
+A00212,S0089,IT,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-08-22,8.74,2,76.67,false
+A00103,S0090,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-11-16,8.6,2,80.0,false
+A00042,S0095,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-09-25,8.92,0,49.0,true
+A00041,S0095,ECE,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-08-02,8.92,0,49.0,true
+A00071,S0109,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-09-22,8.19,0,67.0,true
+A00046,S0112,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-09-06,8.14,0,65.67,true
+A00102,S0114,CSE,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-11-17,6.36,0,75.33,true
+A00225,S0118,MECH,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-11-29,6.99,0,70.33,false
+A00224,S0118,MECH,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-26,6.99,0,70.33,false
+A00226,S0118,MECH,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-08-14,6.99,0,70.33,true
+A00155,S0120,CSE,C02,BlueWave Tech,Data Analyst,5.5,Applied,2026-10-08,9.28,2,59.0,false
+A00203,S0121,MECH,C03,Nimbus Cloud,Cloud Engineer,8.0,Shortlisted,2026-08-06,6.05,1,46.0,false
+A00294,S0123,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-10-24,5.64,0,61.0,false
+A00285,S0124,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-21,7.86,3,63.67,false
+A00284,S0124,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-09-07,7.86,3,63.67,false
+A00290,S0125,CIVIL,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-08-27,8.91,2,81.0,false
+A00254,S0127,MECH,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-02,6.24,0,69.33,false
+A00058,S0128,IT,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-11-15,8.68,0,69.67,true
+A00282,S0131,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-10-17,5.72,0,80.67,false
+A00235,S0134,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-08-11,9.54,0,79.33,true
+A00148,S0142,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-08-09,5.65,0,65.67,false
+A00147,S0142,MECH,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-08-08,5.65,0,65.67,false
+A00177,S0143,IT,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-10-25,6.82,0,76.33,false
+A00236,S0144,IT,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-09-12,8.65,0,63.67,true
+A00199,S0146,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Shortlisted,2026-11-21,5.25,3,,false
+A00200,S0146,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-08-13,5.25,3,,false
+A00104,S0153,IT,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-09-20,7.76,2,74.0,false
+A00078,S0155,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-08-25,5.49,1,68.67,false
+A00173,S0156,CIVIL,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-09-22,8.76,0,,true
+A00247,S0159,MECH,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-10-26,8.4,0,78.33,true
+A00246,S0159,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-11-15,8.4,0,78.33,true
+A00130,S0161,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-09-30,7.23,1,,true
+A00034,S0168,CSE,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-11-13,6.16,0,75.67,true
+A00059,S0172,CIVIL,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-11-13,6.65,3,80.67,false
+A00061,S0172,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-09-23,6.65,3,80.67,false
+A00149,S0174,IT,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-11-07,6.11,1,60.0,false
+A00135,S0175,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-11-15,8.57,3,72.0,false
+A00137,S0175,CSE,C05,Granite Infra,Site Engineer,4.2,Applied,2026-10-08,8.57,3,72.0,false
+A00108,S0178,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-09,6.45,1,69.67,false
+A00238,S0181,CSE,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-08-30,7.76,0,59.0,true
+A00138,S0191,ECE,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-10-06,7.65,0,56.33,true
+A00083,S0192,MECH,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-11-10,8.31,0,,true
+A00105,S0197,IT,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-11-27,7.86,1,76.33,true
+A00008,S0200,MECH,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-11-15,5.39,0,68.0,false
+A00007,S0200,MECH,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-11-25,5.39,0,68.0,false
+A00266,S0002,ECE,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-08-12,8.54,0,48.67,true
+A00180,S0004,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-11-05,7.43,0,81.67,true
+A00142,S0005,CIVIL,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-08-08,7.01,0,,true
+A00143,S0005,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-10-26,7.01,0,,true
+A00023,S0010,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-10-27,5.6,2,73.67,false
+A00032,S0013,ECE,C02,BlueWave Tech,Data Analyst,5.5,Applied,2026-09-07,8.71,3,60.33,false
+A00111,S0015,ECE,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-08-21,6.78,0,64.67,true
+A00113,S0020,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-11-10,9.38,0,85.67,true
+A00073,S0021,ECE,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-10-30,8.15,0,65.33,true
+A00072,S0021,ECE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-11-03,8.15,0,65.33,true
+A00070,S0022,ECE,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-09-23,6.27,0,65.0,false
+A00204,S0028,IT,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-10-10,9.66,2,63.67,false
+A00252,S0029,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-10-18,8.27,0,87.33,true
+A00039,S0032,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Selected,2026-08-07,8.66,0,71.67,true
+A00040,S0032,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-10-03,8.66,0,71.67,true
+A00196,S0034,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-08-27,6.79,0,64.33,false
+A00239,S0038,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-10-12,8.68,0,60.33,true
+A00081,S0047,ECE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-10-28,7.59,1,73.33,true
+A00055,S0048,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-09-11,8.77,1,80.33,true
+A00054,S0048,ECE,C05,Granite Infra,Site Engineer,4.2,Applied,2026-11-23,8.77,1,80.33,true
+A00026,S0049,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-10-17,5.47,0,75.33,false
+A00001,S0052,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-09-22,5.92,0,60.33,false
+A00002,S0052,ECE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-11-14,5.92,0,60.33,false
+A00158,S0057,MECH,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-09-08,7.33,0,46.33,true
+A00189,S0067,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Selected,2026-08-06,7.85,0,81.0,true
+A00188,S0067,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-10-26,7.85,0,81.0,true
+A00110,S0071,IT,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-09-04,9.46,2,50.67,false
+A00085,S0076,IT,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-09-18,7.94,3,78.33,false
+A00011,S0080,CIVIL,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-09-02,6.01,0,63.0,true
+A00010,S0081,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-08-29,7.43,0,51.67,true
+A00086,S0083,CSE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-11-11,6.6,0,62.33,true
+A00093,S0084,ECE,C01,Orion Systems,Software Engineer,6.0,Applied,2026-08-07,8.56,0,52.67,true
+A00036,S0085,CIVIL,C06,Pulse Analytics,Big Data Engineer,9.0,Applied,2026-10-05,5.05,0,57.0,false
+A00259,S0086,ECE,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-11-09,7.62,1,46.0,true
+A00053,S0087,MECH,C01,Orion Systems,Software Engineer,6.0,Applied,2026-09-12,5.61,0,59.33,false
+A00257,S0088,IT,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-11-07,6.01,0,60.0,false
+A00256,S0088,IT,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-10-24,6.01,0,60.0,false
+A00213,S0089,IT,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-10-09,8.74,2,76.67,false
+A00133,S0093,ECE,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-08-11,6.28,1,78.0,false
+A00134,S0093,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-10-07,6.28,1,78.0,false
+A00043,S0095,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-09-03,8.92,0,49.0,true
+A00198,S0097,IT,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-10-08,6.34,0,62.0,true
+A00047,S0103,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-11-06,5.91,0,61.0,false
+A00115,S0104,CSE,C02,BlueWave Tech,Data Analyst,5.5,Selected,2026-10-21,7.5,1,58.33,true
+A00270,S0108,MECH,C05,Granite Infra,Site Engineer,4.2,Selected,2026-10-27,8.35,0,69.0,true
+A00099,S0110,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-09-06,7.95,0,65.33,true
+A00045,S0112,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-08-25,8.14,0,65.67,true
+A00049,S0113,ECE,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-11-10,7.45,1,48.67,true
+A00050,S0113,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-10-11,7.45,1,48.67,false
+A00157,S0120,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-08-29,9.28,2,59.0,false
+A00156,S0120,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-08-17,9.28,2,59.0,false
+A00018,S0122,CIVIL,C05,Granite Infra,Site Engineer,4.2,Applied,2026-10-22,7.23,0,60.33,true
+A00292,S0125,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-08-09,8.91,2,81.0,false
+A00253,S0127,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-11-09,6.24,0,69.33,false
+A00056,S0128,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-11-03,8.68,0,69.67,true
+A00067,S0133,MECH,C01,Orion Systems,Software Engineer,6.0,Selected,2026-11-16,5.3,1,66.67,false
+A00065,S0133,MECH,C02,BlueWave Tech,Data Analyst,5.5,Selected,2026-08-22,5.3,1,66.67,false
+A00066,S0133,MECH,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-11-01,5.3,1,66.67,false
+A00171,S0138,ECE,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-11-13,7.34,0,81.0,true
+A00273,S0141,MECH,C02,BlueWave Tech,Data Analyst,5.5,Applied,2026-09-05,7.84,0,86.67,true
+A00249,S0145,IT,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-10-04,9.01,0,82.67,true
+A00229,S0152,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-09-21,9.63,0,53.67,true
+A00230,S0152,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-09-01,9.63,0,53.67,true
+A00207,S0154,MECH,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-09-18,9.52,0,58.67,true
+A00079,S0155,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-09-05,5.49,1,68.67,false
+A00080,S0155,ECE,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-08-29,5.49,1,68.67,false
+A00244,S0157,IT,C01,Orion Systems,Software Engineer,6.0,Selected,2026-11-05,5.33,0,60.33,false
+A00242,S0157,IT,C05,Granite Infra,Site Engineer,4.2,Applied,2026-11-17,5.33,0,60.33,false
+A00243,S0157,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-08-27,5.33,0,60.33,false
+A00095,S0160,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-09-30,9.63,0,71.0,true
+A00096,S0160,CIVIL,C06,Pulse Analytics,Big Data Engineer,9.0,Applied,2026-11-07,9.63,0,71.0,true
+A00169,S0162,IT,C02,BlueWave Tech,Data Analyst,5.5,Selected,2026-09-07,6.55,0,73.0,false
+A00091,S0165,MECH,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-10-29,9.08,0,56.0,true
+A00025,S0166,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Applied,2026-09-26,8.83,0,55.67,true
+A00181,S0170,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-10-30,6.41,0,78.67,false
+A00183,S0170,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-10-11,6.41,0,78.67,false
+A00060,S0172,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-09-12,6.65,3,80.67,false
+A00154,S0173,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-11-20,6.69,0,53.33,false
+A00150,S0174,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-10-22,6.11,1,60.0,false
+A00063,S0179,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-11-09,5.22,0,88.67,false
+A00162,S0186,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-08-05,7.68,0,52.0,true
+A00264,S0193,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-09-27,6.38,0,73.33,false
+A00227,S0199,MECH,C05,Granite Infra,Site Engineer,4.2,Applied,2026-08-25,9.52,0,51.0,true
+A00265,S0002,ECE,C05,Granite Infra,Site Engineer,4.2,Applied,2026-08-12,8.54,0,48.67,true
+A00179,S0004,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-09-08,7.43,0,81.67,false
+A00141,S0005,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-09-23,7.01,0,,true
+A00125,S0009,CIVIL,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-10-30,6.27,0,72.67,false
+A00024,S0010,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-09-28,5.6,2,73.67,false
+A00112,S0020,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-08-02,9.38,0,85.67,true
+A00074,S0021,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-08-27,8.15,0,65.33,true
+A00223,S0023,CIVIL,C01,Orion Systems,Software Engineer,6.0,Selected,2026-09-05,7.06,0,88.33,true
+A00184,S0024,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-09-19,9.79,0,59.67,true
+A00205,S0028,IT,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-10-14,9.66,2,63.67,false
+A00206,S0028,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-09-07,9.66,2,63.67,false
+A00277,S0030,IT,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-09-08,5.54,0,,false
+A00276,S0030,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-09-28,5.54,0,,false
+A00261,S0031,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-08-01,,2,63.67,false
+A00174,S0036,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-10-15,6.15,0,78.33,false
+A00241,S0039,CIVIL,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-11-24,5.79,0,61.67,false
+A00287,S0040,MECH,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-09-20,9.63,2,50.33,false
+A00119,S0041,ECE,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-08-31,8.42,0,64.67,true
+A00233,S0045,UNKNOWN,C01,Orion Systems,Software Engineer,6.0,Applied,2026-09-18,6.1,2,70.33,false
+A00027,S0049,CSE,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-11-19,5.47,0,75.33,false
+A00191,S0050,MECH,C06,Pulse Analytics,Big Data Engineer,9.0,Applied,2026-08-27,7.24,1,,false
+A00170,S0051,CSE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-10-13,5.29,1,65.33,false
+A00152,S0058,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-11-26,5.79,0,70.33,false
+A00151,S0058,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-09-18,5.79,0,70.33,false
+A00275,S0062,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Shortlisted,2026-09-01,8.53,0,78.33,true
+A00214,S0063,CSE,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-08-08,5.24,0,73.67,false
+A00186,S0064,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-11-17,9.61,0,,true
+A00020,S0065,CSE,C02,BlueWave Tech,Data Analyst,5.5,Selected,2026-08-04,7.86,0,76.33,true
+A00021,S0065,CSE,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-10-20,7.86,0,76.33,true
+A00166,S0068,CIVIL,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-09-21,7.71,0,64.67,true
+A00068,S0069,ECE,C02,BlueWave Tech,Data Analyst,5.5,Applied,2026-10-13,8.21,0,60.67,true
+A00069,S0069,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-08-15,8.21,0,60.67,true
+A00038,S0070,MECH,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-04,5.63,0,84.67,false
+A00194,S0072,MECH,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-11-03,7.98,0,,true
+A00029,S0074,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-10-05,9.23,2,76.67,false
+A00145,S0078,CSE,C01,Orion Systems,Software Engineer,6.0,Applied,2026-08-28,9.51,0,,true
+A00144,S0078,CSE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-11-13,9.51,0,,true
+A00097,S0079,CSE,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-11-27,8.56,0,69.0,true
+A00012,S0080,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-10-10,6.01,0,63.0,false
+A00092,S0084,ECE,C02,BlueWave Tech,Data Analyst,5.5,Selected,2026-10-15,8.56,0,52.67,true
+A00035,S0085,CIVIL,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-11-06,5.05,0,57.0,false
+A00211,S0089,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-11-02,8.74,2,76.67,false
+A00107,S0091,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-08-14,9.69,1,68.67,false
+A00116,S0094,MECH,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-08-12,9.19,2,60.0,false
+A00159,S0098,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-10-08,8.08,0,81.33,true
+A00160,S0098,IT,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-08-30,8.08,0,81.33,true
+A00052,S0099,IT,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-08-06,9.51,0,86.0,true
+A00051,S0099,IT,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-10-05,9.51,0,86.0,true
+A00100,S0110,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-10-22,7.95,0,65.33,true
+A00075,S0111,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-09-10,6.38,0,73.67,false
+A00048,S0113,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-08-13,7.45,1,48.67,false
+A00291,S0125,CIVIL,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-09-07,8.91,2,81.0,false
+A00057,S0128,IT,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-10-15,8.68,0,69.67,true
+A00234,S0134,CIVIL,C05,Granite Infra,Site Engineer,4.2,Applied,2026-08-02,9.54,0,79.33,true
+A00210,S0136,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-10-02,9.1,3,57.0,false
+A00172,S0138,ECE,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-09-08,7.34,0,81.0,true
+A00163,S0139,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-08-09,6.87,0,76.33,true
+A00164,S0139,CSE,C05,Granite Infra,Site Engineer,4.2,Applied,2026-08-05,6.87,0,76.33,true
+A00178,S0143,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Shortlisted,2026-10-07,6.82,0,76.33,false
+A00250,S0145,IT,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-09-14,9.01,0,82.67,true
+A00248,S0145,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-10-28,9.01,0,82.67,true
+A00218,S0150,MECH,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-08-02,8.36,1,72.67,false
+A00245,S0159,MECH,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-10-12,8.4,0,78.33,true
+A00094,S0160,CIVIL,C05,Granite Infra,Site Engineer,4.2,Applied,2026-09-22,9.63,0,71.0,true
+A00131,S0161,MECH,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-11-11,7.23,1,,false
+A00123,S0176,ECE,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-09-29,6.04,0,63.0,false
+A00269,S0177,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-08-11,9.0,0,,true
+A00176,S0180,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-10-11,8.06,1,63.33,false
+A00161,S0189,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-09-05,7.93,1,71.33,true
+A00084,S0192,MECH,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-09-06,8.31,0,,true
+A00118,S0194,CSE,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-11-28,8.3,2,68.67,false
+A00279,S0198,MECH,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-11-19,5.6,0,,false
+A00121,S0008,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-10-13,5.45,0,65.33,false
+A00124,S0009,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-11-27,6.27,0,72.67,false
+A00004,S0012,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-10-06,5.92,0,86.0,false
+A00114,S0020,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Shortlisted,2026-10-26,9.38,0,85.67,true
+A00185,S0024,ECE,C05,Granite Infra,Site Engineer,4.2,Applied,2026-08-27,9.79,0,59.67,true
+A00278,S0030,IT,C05,Granite Infra,Site Engineer,4.2,Applied,2026-09-20,5.54,0,,false
+A00101,S0043,ECE,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-10-13,5.31,0,57.0,false
+A00231,S0045,UNKNOWN,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-11-18,6.1,2,70.33,false
+A00082,S0047,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-09-10,7.59,1,73.33,false
+A00193,S0050,MECH,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-11-25,7.24,1,,true
+A00192,S0050,MECH,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-09-12,7.24,1,,true
+A00129,S0061,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-10-17,5.74,0,83.0,false
+A00215,S0063,CSE,C05,Granite Infra,Site Engineer,4.2,Selected,2026-11-16,5.24,0,73.67,false
+A00187,S0064,CSE,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-10-08,9.61,0,,true
+A00251,S0066,MECH,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-11-16,5.58,2,63.0,false
+A00167,S0068,CIVIL,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-10-09,7.71,0,64.67,true
+A00037,S0070,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-08-12,5.63,0,84.67,false
+A00028,S0074,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-08-17,9.23,2,76.67,false
+A00030,S0074,IT,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-09-10,9.23,2,76.67,false
+A00087,S0083,CSE,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-08-06,6.6,0,62.33,false
+A00258,S0086,ECE,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-08-20,7.62,1,46.0,false
+A00031,S0092,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-09-27,5.86,2,58.67,false
+A00132,S0093,ECE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-10-16,6.28,1,78.0,false
+A00117,S0094,MECH,C04,Helix Electronics,Embedded Engineer,5.0,Shortlisted,2026-08-13,9.19,2,60.0,false
+A00197,S0097,IT,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-09-06,6.34,0,62.0,false
+A00015,S0102,MECH,C05,Granite Infra,Site Engineer,4.2,Rejected,2026-08-20,7.91,0,61.33,true
+A00271,S0108,MECH,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-08-18,8.35,0,69.0,true
+A00272,S0108,MECH,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-09-04,8.35,0,69.0,true
+A00077,S0111,IT,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-09-13,6.38,0,73.67,false
+A00076,S0111,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-09-28,6.38,0,73.67,false
+A00044,S0112,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Applied,2026-08-07,8.14,0,65.67,true
+A00098,S0115,CSE,C04,Helix Electronics,Embedded Engineer,5.0,Rejected,2026-11-21,8.93,1,54.0,true
+A00219,S0116,ECE,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-08-08,8.87,0,51.67,true
+A00217,S0117,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Applied,2026-10-20,9.72,0,92.33,true
+A00202,S0121,MECH,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-09-17,6.05,1,46.0,false
+A00019,S0122,CIVIL,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-09-03,7.23,0,60.33,true
+A00017,S0122,CIVIL,C03,Nimbus Cloud,Cloud Engineer,8.0,Rejected,2026-08-04,7.23,0,60.33,true
+A00293,S0123,MECH,C06,Pulse Analytics,Big Data Engineer,9.0,Applied,2026-09-08,5.64,0,61.0,false
+A00283,S0124,CIVIL,C02,BlueWave Tech,Data Analyst,5.5,Applied,2026-09-20,7.86,3,63.67,false
+A00255,S0127,MECH,C01,Orion Systems,Software Engineer,6.0,Applied,2026-10-10,6.24,0,69.33,false
+A00222,S0130,ECE,C05,Granite Infra,Site Engineer,4.2,Selected,2026-09-22,6.3,0,72.33,true
+A00220,S0130,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-10-24,6.3,0,72.33,false
+A00221,S0130,ECE,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-08-01,6.3,0,72.33,false
+A00281,S0131,ECE,C07,Vertex Motors,Design Engineer,4.8,Rejected,2026-08-18,5.72,0,80.67,false
+A00013,S0132,ECE,C02,BlueWave Tech,Data Analyst,5.5,Shortlisted,2026-10-08,5.31,0,79.0,false
+A00014,S0132,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Applied,2026-10-22,5.31,0,79.0,false
+A00209,S0136,MECH,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-09-02,9.1,3,57.0,false
+A00208,S0136,MECH,C07,Vertex Motors,Design Engineer,4.8,Selected,2026-11-29,9.1,3,57.0,false
+A00165,S0139,CSE,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-10-26,6.87,0,76.33,false
+A00016,S0140,ECE,C06,Pulse Analytics,Big Data Engineer,9.0,Selected,2026-11-24,9.03,2,64.0,false
+A00274,S0141,MECH,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-10-01,7.84,0,86.67,true
+A00146,S0142,MECH,C01,Orion Systems,Software Engineer,6.0,Shortlisted,2026-08-09,5.65,0,65.67,false
+A00237,S0144,IT,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-11-18,8.65,0,63.67,true
+A00201,S0146,CIVIL,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-11-01,5.25,3,,false
+A00228,S0152,ECE,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-09-20,9.63,0,53.67,true
+A00090,S0165,MECH,C02,BlueWave Tech,Data Analyst,5.5,Rejected,2026-09-04,9.08,0,56.0,true
+A00033,S0168,CSE,C07,Vertex Motors,Design Engineer,4.8,Shortlisted,2026-11-19,6.16,0,75.67,false
+A00182,S0170,CSE,C02,BlueWave Tech,Data Analyst,5.5,Applied,2026-09-29,6.41,0,78.67,false
+A00136,S0175,CSE,C01,Orion Systems,Software Engineer,6.0,Selected,2026-10-04,8.57,3,72.0,false
+A00268,S0177,CSE,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-09-22,9.0,0,,true
+A00109,S0178,ECE,C04,Helix Electronics,Embedded Engineer,5.0,Selected,2026-11-22,6.45,1,69.67,false
+A00064,S0179,IT,C01,Orion Systems,Software Engineer,6.0,Rejected,2026-10-14,5.22,0,88.67,false
+A00062,S0179,IT,C03,Nimbus Cloud,Cloud Engineer,8.0,Selected,2026-09-03,5.22,0,88.67,false
+A00263,S0193,ECE,C07,Vertex Motors,Design Engineer,4.8,Applied,2026-08-12,6.38,0,73.33,false
+A00106,S0197,IT,C06,Pulse Analytics,Big Data Engineer,9.0,Shortlisted,2026-08-05,7.86,1,76.33,false
+A00280,S0198,MECH,C05,Granite Infra,Site Engineer,4.2,Shortlisted,2026-09-12,5.6,0,,false
+A00006,S0200,MECH,C06,Pulse Analytics,Big Data Engineer,9.0,Rejected,2026-08-17,5.39,0,68.0,false

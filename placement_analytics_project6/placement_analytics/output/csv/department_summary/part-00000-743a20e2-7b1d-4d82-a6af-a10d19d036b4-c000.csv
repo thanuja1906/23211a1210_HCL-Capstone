@@ -1,0 +1,7 @@
+department,total_students,eligible,placed,avg_cgpa,avg_assessment,placement_rate_pct
+UNKNOWN,1,0,1,6.1,70.33,100.0
+IT,37,25,11,7.62,69.94,29.73
+ECE,44,34,12,7.47,67.01,27.27
+CIVIL,38,26,8,7.37,71.11,21.05
+MECH,39,22,7,7.41,64.14,17.95
+CSE,41,28,6,7.55,68.43,14.63

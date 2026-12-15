@@ -1,0 +1,10 @@
+dataset,issue,rows_affected
+students,missing student_id (dropped),1
+students,missing/unknown department -> 'UNKNOWN',1
+students,duplicate student_id (kept highest-CGPA row),2
+students,"missing cgpa (kept, flagged ineligible)",1
+assessments,duplicate student rows,1
+assessments,rows with a missing score (avg uses available scores),2
+applications,duplicate applications (same student+company),2
+applications,unknown company_id (quarantined),1
+applications,unknown student_id (quarantined),1

@@ -1,0 +1,23 @@
+test_all_scores_missing_gives_null_average (test_cleaning.CleaningTests.test_all_scores_missing_gives_null_average) ... 
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+ok
+test_average_ignores_missing_scores_and_sets_flag (test_cleaning.CleaningTests.test_average_ignores_missing_scores_and_sets_flag) ... ok
+test_blank_id_becomes_null (test_cleaning.CleaningTests.test_blank_id_becomes_null) ... ok
+test_department_variants_are_standardised (test_cleaning.CleaningTests.test_department_variants_are_standardised) ... 
+[Stage 5:>                                                          (0 + 1) / 1]
+
+                                                                                
+ok
+test_duplicate_application_removed_keeps_earliest (test_cleaning.CleaningTests.test_duplicate_application_removed_keeps_earliest) ... ok
+test_duplicate_student_keeps_highest_cgpa (test_cleaning.CleaningTests.test_duplicate_student_keeps_highest_cgpa) ... ok
+test_empty_input_does_not_fail (test_cleaning.CleaningTests.test_empty_input_does_not_fail) ... ok
+test_missing_or_unknown_department_becomes_unknown (test_cleaning.CleaningTests.test_missing_or_unknown_department_becomes_unknown) ... ok
+test_null_cgpa_row_is_kept_when_not_duplicated (test_cleaning.CleaningTests.test_null_cgpa_row_is_kept_when_not_duplicated) ... ok
+test_orphan_applications_are_split_out (test_cleaning.CleaningTests.test_orphan_applications_are_split_out) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 21.425s
+
+OK

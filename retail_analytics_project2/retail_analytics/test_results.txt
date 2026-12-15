@@ -1,0 +1,50 @@
+test_category_share (test_analytics.AnalyticsTests.test_category_share) ... ok
+test_empty_sales_are_handled (test_analytics.AnalyticsTests.test_empty_sales_are_handled) ... ok
+test_inventory_and_unsold (test_analytics.AnalyticsTests.test_inventory_and_unsold) ... ok
+test_low_stock_user_defined_threshold (test_analytics.AnalyticsTests.test_low_stock_user_defined_threshold) ... ok
+test_low_stock_uses_product_reorder_level_strictly_below (test_analytics.AnalyticsTests.test_low_stock_uses_product_reorder_level_strictly_below) ... ok
+test_monthly_revenue_fills_month_with_no_sales (test_analytics.AnalyticsTests.test_monthly_revenue_fills_month_with_no_sales) ... ok
+test_monthly_revenue_with_explicit_range (test_analytics.AnalyticsTests.test_monthly_revenue_with_explicit_range) ... ok
+test_report_contains_key_sections (test_analytics.AnalyticsTests.test_report_contains_key_sections) ... ok
+test_revenue_by_product_and_top (test_analytics.AnalyticsTests.test_revenue_by_product_and_top) ... ok
+test_summary_with_discount (test_analytics.AnalyticsTests.test_summary_with_discount) ... ok
+test_empty_file (test_loader.LoaderTests.test_empty_file) ... ok
+test_errors_are_written_to_log (test_loader.LoaderTests.test_errors_are_written_to_log) ... ok
+test_good_and_bad_product_rows (test_loader.LoaderTests.test_good_and_bad_product_rows) ... ok
+test_header_only_file (test_loader.LoaderTests.test_header_only_file) ... ok
+test_invalid_json (test_loader.LoaderTests.test_invalid_json) ... ok
+test_json_formats (test_loader.LoaderTests.test_json_formats) ... ok
+test_json_sales_with_date_alias_and_ddmmyyyy (test_loader.LoaderTests.test_json_sales_with_date_alias_and_ddmmyyyy) ... ok
+test_missing_columns (test_loader.LoaderTests.test_missing_columns) ... ok
+test_missing_file_and_bad_extension (test_loader.LoaderTests.test_missing_file_and_bad_extension) ... ok
+test_sales_problem_rows (test_loader.LoaderTests.test_sales_problem_rows) ... ok
+test_processing_errors_reach_the_log_file (test_logging.LoggingTests.test_processing_errors_reach_the_log_file) ... ok
+test_bad_prices_rejected (test_models.ProductValidationTests.test_bad_prices_rejected) ... ok
+test_blank_name_rejected (test_models.ProductValidationTests.test_blank_name_rejected) ... ok
+test_invalid_product_ids_rejected (test_models.ProductValidationTests.test_invalid_product_ids_rejected) ... ok
+test_missing_price_rejected (test_models.ProductValidationTests.test_missing_price_rejected) ... ok
+test_negative_or_fractional_stock_rejected (test_models.ProductValidationTests.test_negative_or_fractional_stock_rejected) ... ok
+test_valid_product_normalised (test_models.ProductValidationTests.test_valid_product_normalised) ... ok
+test_date_formats_normalised (test_models.SaleValidationTests.test_date_formats_normalised) ... ok
+test_discount_range (test_models.SaleValidationTests.test_discount_range) ... ok
+test_fractional_quantity_rejected (test_models.SaleValidationTests.test_fractional_quantity_rejected) ... ok
+test_helpers (test_models.SaleValidationTests.test_helpers) ... ok
+test_invalid_dates_rejected (test_models.SaleValidationTests.test_invalid_dates_rejected) ... ok
+test_negative_and_zero_quantity_rejected (test_models.SaleValidationTests.test_negative_and_zero_quantity_rejected) ... ok
+test_valid_sale (test_models.SaleValidationTests.test_valid_sale) ... ok
+test_delete_rules (test_repository.RepositoryTests.test_delete_rules) ... ok
+test_duplicate_product_rejected (test_repository.RepositoryTests.test_duplicate_product_rejected) ... ok
+test_duplicate_sale_id_rejected_and_stock_untouched (test_repository.RepositoryTests.test_duplicate_sale_id_rejected_and_stock_untouched) ... ok
+test_historical_load_does_not_change_stock (test_repository.RepositoryTests.test_historical_load_does_not_change_stock) ... ok
+test_invalid_update_changes_nothing (test_repository.RepositoryTests.test_invalid_update_changes_nothing) ... ok
+test_live_sale_reduces_stock_and_blocks_oversell (test_repository.RepositoryTests.test_live_sale_reduces_stock_and_blocks_oversell) ... ok
+test_next_sale_id (test_repository.RepositoryTests.test_next_sale_id) ... ok
+test_sale_uses_product_price_when_none_given (test_repository.RepositoryTests.test_sale_uses_product_price_when_none_given) ... ok
+test_search (test_repository.RepositoryTests.test_search) ... ok
+test_unknown_product_id_in_sale (test_repository.RepositoryTests.test_unknown_product_id_in_sale) ... ok
+test_update_product (test_repository.RepositoryTests.test_update_product) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.135s
+
+OK

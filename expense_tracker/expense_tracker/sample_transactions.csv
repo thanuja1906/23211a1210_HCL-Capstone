@@ -1,0 +1,26 @@
+date,type,category,amount,description
+2026-09-01,income,Salary,30000,September stipend
+2026-09-03,expense,Rent,8000,Hostel rent
+2026-09-07,expense,Food,2400,Groceries and mess
+2026-09-12,expense,Transport,900,Metro card
+2026-09-20,expense,Entertainment,700,Movie
+2026-10-01,income,Salary,30000,October stipend
+2026-10-03,expense,Rent,8000,Hostel rent
+2026-10-08,expense,Food,3100,Groceries and mess
+2026-10-14,expense,Shopping,2500,Clothes
+2026-10-18,expense,Utilities,650,Mobile recharge
+2026-10-25,expense,Education,1800,Online course
+2026-11-01,income,Salary,30000,November stipend
+2026-11-03,expense,Rent,8000,Hostel rent
+2026-11-06,expense,Food,3600,Groceries and mess
+2026-11-11,expense,Transport,1200,Cab and metro
+2026-11-15,expense,Health,950,Pharmacy
+2026-11-22,expense,Shopping,4200,Festival shopping
+2026-11-28,expense,Entertainment,1500,Concert
+2026-12-01,income,Salary,30000,December stipend
+2026-12-02,expense,Rent,8000,Hostel rent
+2026-12-05,expense,Food,2800,Groceries and mess
+2026-12-09,expense,Utilities,700,Mobile recharge
+bad-date,expense,Food,100,Invalid date row (should be skipped)
+2026-12-10,expense,Food,-50,Negative amount (should be skipped)
+2026-12-11,expense,Gadgets,500,Unknown category (should be skipped)

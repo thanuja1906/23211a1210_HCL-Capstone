@@ -1,0 +1,10 @@
+product_id,name,category,price,stock,reorder_level,supplier
+P101,Travel Mug,Home,349.00,40,10,Urban Wholesale
+P101,Travel Mug Duplicate,Home,349.00,40,10,Urban Wholesale
+P102,Pencil Case,Stationery,,25,10,Northgate Supply
+P103,Dumbbell 2kg,Fitness,-499,10,5,Zenith Imports
+P104,Rubber Band Ball,Stationery,abc,10,5,
+P105,,Home,99.00,10,5,
+P 106!,Bad Id Item,Home,99.00,10,5,
+P107,Gift Card,Home,500.00,-3,5,
+P108,Desk Lamp,Home,899.00,12,5,Apex Distributors

@@ -1,0 +1,8 @@
+company_id,company_name,job_role,package_lpa,min_cgpa,max_backlogs
+C01,Orion Systems,Software Engineer,6.0,7.0,0
+C02,BlueWave Tech,Data Analyst,5.5,7.5,1
+C03,Nimbus Cloud,Cloud Engineer,8.0,7.0,0
+C04,Helix Electronics,Embedded Engineer,5.0,6.5,1
+C05,Granite Infra,Site Engineer,4.2,6.0,2
+C06,Pulse Analytics,Big Data Engineer,9.0,7.5,0
+C07,Vertex Motors,Design Engineer,4.8,6.5,1

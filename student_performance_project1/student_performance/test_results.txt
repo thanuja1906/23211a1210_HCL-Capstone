@@ -1,0 +1,44 @@
+test_department_report (test_analytics.AnalyticsTests.test_department_report) ... ok
+test_empty_dataframe_is_handled (test_analytics.AnalyticsTests.test_empty_dataframe_is_handled) ... ok
+test_grade_distribution_includes_all_grades (test_analytics.AnalyticsTests.test_grade_distribution_includes_all_grades) ... ok
+test_needs_support_lists_failed_and_low_average (test_analytics.AnalyticsTests.test_needs_support_lists_failed_and_low_average) ... ok
+test_results_columns (test_analytics.AnalyticsTests.test_results_columns) ... ok
+test_subject_stats (test_analytics.AnalyticsTests.test_subject_stats) ... ok
+test_summary_and_pass_percentage (test_analytics.AnalyticsTests.test_summary_and_pass_percentage) ... ok
+test_default_user_can_login (test_auth.AuthTests.test_default_user_can_login) ... ok
+test_new_user_and_duplicate (test_auth.AuthTests.test_new_user_and_duplicate) ... ok
+test_wrong_password_and_unknown_user (test_auth.AuthTests.test_wrong_password_and_unknown_user) ... ok
+test_case_insensitive_headers_and_bom (test_csv_io.CsvTests.test_case_insensitive_headers_and_bom) ... ok
+test_empty_file (test_csv_io.CsvTests.test_empty_file) ... ok
+test_export_round_trip (test_csv_io.CsvTests.test_export_round_trip) ... ok
+test_good_and_bad_rows_are_separated (test_csv_io.CsvTests.test_good_and_bad_rows_are_separated) ... ok
+test_header_only_file (test_csv_io.CsvTests.test_header_only_file) ... ok
+test_missing_columns (test_csv_io.CsvTests.test_missing_columns) ... ok
+test_missing_file (test_csv_io.CsvTests.test_missing_file) ... ok
+test_whitespace_only_file (test_csv_io.CsvTests.test_whitespace_only_file) ... ok
+test_add_and_get (test_repository.RepositoryTests.test_add_and_get) ... ok
+test_delete (test_repository.RepositoryTests.test_delete) ... ok
+test_duplicate_roll_number_is_case_insensitive (test_repository.RepositoryTests.test_duplicate_roll_number_is_case_insensitive) ... ok
+test_duplicate_roll_number_rejected (test_repository.RepositoryTests.test_duplicate_roll_number_rejected) ... ok
+test_empty_repository_gives_empty_dataframe_with_columns (test_repository.RepositoryTests.test_empty_repository_gives_empty_dataframe_with_columns) ... ok
+test_invalid_update_changes_nothing (test_repository.RepositoryTests.test_invalid_update_changes_nothing) ... ok
+test_search_by_roll_name_department (test_repository.RepositoryTests.test_search_by_roll_name_department) ... ok
+test_update_name_and_marks (test_repository.RepositoryTests.test_update_name_and_marks) ... ok
+test_update_non_existent_student (test_repository.RepositoryTests.test_update_non_existent_student) ... ok
+test_grade_boundaries (test_student.StudentResultTests.test_grade_boundaries) ... ok
+test_pass_mark_boundary (test_student.StudentResultTests.test_pass_mark_boundary) ... ok
+test_student_with_failed_subject (test_student.StudentResultTests.test_student_with_failed_subject) ... ok
+test_total_average_grade (test_student.StudentResultTests.test_total_average_grade) ... ok
+test_blank_name_rejected (test_student.StudentValidationTests.test_blank_name_rejected) ... ok
+test_blank_roll_number_rejected (test_student.StudentValidationTests.test_blank_roll_number_rejected) ... ok
+test_invalid_name_characters_rejected (test_student.StudentValidationTests.test_invalid_name_characters_rejected) ... ok
+test_marks_boundaries_accepted (test_student.StudentValidationTests.test_marks_boundaries_accepted) ... ok
+test_marks_outside_range_rejected (test_student.StudentValidationTests.test_marks_outside_range_rejected) ... ok
+test_missing_subject_rejected (test_student.StudentValidationTests.test_missing_subject_rejected) ... ok
+test_non_numeric_and_missing_marks_rejected (test_student.StudentValidationTests.test_non_numeric_and_missing_marks_rejected) ... ok
+test_valid_student_is_normalised (test_student.StudentValidationTests.test_valid_student_is_normalised) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.555s
+
+OK

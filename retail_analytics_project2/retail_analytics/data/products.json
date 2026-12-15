@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "product_id": "P031",
+      "name": "Laptop Sleeve 14in",
+      "category": "Electronics",
+      "price": 649.0,
+      "stock": 35,
+      "reorder_level": 10,
+      "supplier": "Apex Distributors"
+    },
+    {
+      "product_id": "P032",
+      "name": "Mixed Nuts 500g",
+      "category": "Grocery",
+      "price": 399.0,
+      "stock": 6,
+      "reorder_level": 15,
+      "supplier": "BrightLine Traders"
+    },
+    {
+      "product_id": "P033",
+      "name": "Whiteboard Marker Set",
+      "category": "Stationery",
+      "price": 149.0,
+      "stock": 52,
+      "reorder_level": 12,
+      "supplier": "Northgate Supply"
+    },
+    {
+      "product_id": "P034",
+      "name": "Foam Roller",
+      "category": "Fitness",
+      "price": 799.0,
+      "stock": 18,
+      "reorder_level": 8,
+      "supplier": "Zenith Imports"
+    }
+  ]
+}

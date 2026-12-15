@@ -1,0 +1,242 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/14 09:27:50 WARN Utils: Your hostname, vm, resolves to a loopback address: 127.0.0.1; using 192.0.2.2 instead (on interface eth0)
+26/12/14 09:27:50 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/usr/local/lib/python3.12/dist-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/14 09:27:51 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+======================================================================
+1. LOAD DATASETS (explicit schemas)
+======================================================================
+students: 203 rows
+root
+ |-- student_id: string (nullable = true)
+ |-- name: string (nullable = true)
+ |-- department: string (nullable = true)
+ |-- cgpa: double (nullable = true)
+ |-- graduation_year: integer (nullable = true)
+ |-- backlogs: integer (nullable = true)
+
+assessments: 185 rows
+root
+ |-- student_id: string (nullable = true)
+ |-- aptitude_score: integer (nullable = true)
+ |-- coding_score: integer (nullable = true)
+ |-- communication_score: integer (nullable = true)
+
+companies: 7 rows
+root
+ |-- company_id: string (nullable = true)
+ |-- company_name: string (nullable = true)
+ |-- job_role: string (nullable = true)
+ |-- package_lpa: double (nullable = true)
+ |-- min_cgpa: double (nullable = true)
+ |-- max_backlogs: integer (nullable = true)
+
+applications: 298 rows
+root
+ |-- application_id: string (nullable = true)
+ |-- student_id: string (nullable = true)
+ |-- company_id: string (nullable = true)
+ |-- status: string (nullable = true)
+ |-- application_date: string (nullable = true)
+
+
+======================================================================
+2. CLEAN AND VALIDATE
+======================================================================
++------------+-----------------------------------------------------+-------------+
+|dataset     |issue                                                |rows_affected|
++------------+-----------------------------------------------------+-------------+
+|students    |missing student_id (dropped)                         |1            |
+|students    |missing/unknown department -> 'UNKNOWN'              |1            |
+|students    |duplicate student_id (kept highest-CGPA row)         |2            |
+|students    |missing cgpa (kept, flagged ineligible)              |1            |
+|assessments |duplicate student rows                               |1            |
+|assessments |rows with a missing score (avg uses available scores)|2            |
+|applications|duplicate applications (same student+company)        |2            |
+|applications|unknown company_id (quarantined)                     |1            |
+|applications|unknown student_id (quarantined)                     |1            |
++------------+-----------------------------------------------------+-------------+
+
+
+======================================================================
+3. JOIN STUDENT + ASSESSMENT + APPLICATION + COMPANY
+======================================================================
+Joined application rows: 294
++--------------+----------+----------+-----------------+-----------+----------------------+
+|application_id|student_id|department|company_name     |status     |meets_company_criteria|
++--------------+----------+----------+-----------------+-----------+----------------------+
+|A00267        |S0002     |ECE       |Helix Electronics|Selected   |true                  |
+|A00288        |S0006     |CSE       |Orion Systems    |Applied    |true                  |
+|A00289        |S0006     |CSE       |Granite Infra    |Applied    |true                  |
+|A00120        |S0008     |CSE       |Vertex Motors    |Rejected   |false                 |
+|A00009        |S0011     |CIVIL     |Granite Infra    |Applied    |true                  |
+|A00003        |S0012     |CIVIL     |Orion Systems    |Selected   |false                 |
+|A00005        |S0012     |CIVIL     |Nimbus Cloud     |Shortlisted|false                 |
+|A00195        |S0016     |CSE       |Pulse Analytics  |Rejected   |true                  |
++--------------+----------+----------+-----------------+-----------+----------------------+
+only showing top 8 rows
+Students with no application: 50
+
+======================================================================
+4. METRICS (DataFrame API)
+======================================================================
++--------------+-----------------+----------------+------------------+---------------+--------------------+-------------------------+
+|total_students|eligible_students|students_applied|total_applications|students_placed|placement_pct_of_all|placement_pct_of_eligible|
++--------------+-----------------+----------------+------------------+---------------+--------------------+-------------------------+
+|200           |135              |150             |294               |45             |22.5                |33.33                    |
++--------------+-----------------+----------------+------------------+---------------+--------------------+-------------------------+
+
++----------+--------------+--------+------+--------+--------------+------------------+
+|department|total_students|eligible|placed|avg_cgpa|avg_assessment|placement_rate_pct|
++----------+--------------+--------+------+--------+--------------+------------------+
+|   UNKNOWN|             1|       0|     1|     6.1|         70.33|             100.0|
+|        IT|            37|      25|    11|    7.62|         69.94|             29.73|
+|       ECE|            44|      34|    12|    7.47|         67.01|             27.27|
+|     CIVIL|            38|      26|     8|    7.37|         71.11|             21.05|
+|      MECH|            39|      22|     7|    7.41|         64.14|             17.95|
+|       CSE|            41|      28|     6|    7.55|         68.43|             14.63|
++----------+--------------+--------+------+--------+--------------+------------------+
+
++-----------------+-----------------+-----------+------------+-----------+--------+----------------------+------------------+
+|company_name     |job_role         |package_lpa|applications|shortlisted|selected|applied_below_criteria|selection_rate_pct|
++-----------------+-----------------+-----------+------------+-----------+--------+----------------------+------------------+
+|Helix Electronics|Embedded Engineer|5.0        |45          |8          |10      |22                    |22.22             |
+|Vertex Motors    |Design Engineer  |4.8        |46          |12         |8       |23                    |17.39             |
+|Pulse Analytics  |Big Data Engineer|9.0        |47          |13         |8       |32                    |17.02             |
+|Nimbus Cloud     |Cloud Engineer   |8.0        |40          |6          |8       |30                    |20.0              |
+|BlueWave Tech    |Data Analyst     |5.5        |41          |13         |7       |21                    |17.07             |
+|Orion Systems    |Software Engineer|6.0        |38          |12         |6       |23                    |15.79             |
+|Granite Infra    |Site Engineer    |4.2        |37          |11         |3       |9                     |8.11              |
++-----------------+-----------------+-----------+------------+-----------+--------+----------------------+------------------+
+
+
+======================================================================
+5. SPARK SQL REPORTS
+======================================================================
+-- Department-wise selection rate (SQL)
++----------+--------------+------+------------------+
+|department|total_students|placed|placement_rate_pct|
++----------+--------------+------+------------------+
+|   UNKNOWN|             1|     1|            100.00|
+|        IT|            37|    11|             29.73|
+|       ECE|            44|    12|             27.27|
+|     CIVIL|            38|     8|             21.05|
+|      MECH|            39|     7|             17.95|
+|       CSE|            41|     6|             14.63|
++----------+--------------+------+------------------+
+
+-- Top 5 companies by selections (SQL)
++-----------------+--------+------------+------------------+
+|company_name     |selected|applications|selection_rate_pct|
++-----------------+--------+------------+------------------+
+|Helix Electronics|10      |45          |22.22             |
+|Nimbus Cloud     |8       |40          |20.0              |
+|Vertex Motors    |8       |46          |17.39             |
+|Pulse Analytics  |8       |47          |17.02             |
+|BlueWave Tech    |7       |41          |17.07             |
++-----------------+--------+------------+------------------+
+
+-- Package statistics of selected students (SQL)
++----------+---------------+---------------+------+
+|department|avg_package_lpa|max_package_lpa|offers|
++----------+---------------+---------------+------+
+|   UNKNOWN|            8.0|            8.0|     1|
+|        IT|           6.82|            9.0|    12|
+|       ECE|           6.42|            9.0|    13|
+|       CSE|           6.03|            8.0|     7|
+|     CIVIL|           5.85|            9.0|     8|
+|      MECH|           5.46|            9.0|     9|
++----------+---------------+---------------+------+
+
+-- Eligible students who never applied (SQL)
++----------+------------------------+
+|department|eligible_but_not_applied|
++----------+------------------------+
+|     CIVIL|                      11|
+|       CSE|                       9|
+|        IT|                       7|
+|      MECH|                       5|
+|       ECE|                       4|
++----------+------------------------+
+
+
+======================================================================
+6. WINDOW FUNCTION RANKINGS
+======================================================================
++--------------+-----------------+--------+------------+
+|selection_rank|company_name     |selected|applications|
++--------------+-----------------+--------+------------+
+|1             |Helix Electronics|10      |45          |
+|2             |Vertex Motors    |8       |46          |
+|2             |Pulse Analytics  |8       |47          |
+|2             |Nimbus Cloud     |8       |40          |
+|3             |BlueWave Tech    |7       |41          |
+|4             |Orion Systems    |6       |38          |
+|5             |Granite Infra    |3       |37          |
++--------------+-----------------+--------+------------+
+
+Top-3 students by assessment score in each department
++----------+------------+----------+------------+----+---------+
+|department|rank_in_dept|student_id|        name|cgpa|avg_score|
++----------+------------+----------+------------+----+---------+
+|     CIVIL|           1|     S0023|Student_0023|7.06|    88.33|
+|     CIVIL|           2|     S0012|Student_0012|5.92|     86.0|
+|     CIVIL|           3|     S0151|Student_0151|7.91|     83.0|
+|       CSE|           1|     S0029|Student_0029|8.27|    87.33|
+|       CSE|           2|     S0019|Student_0019|8.86|    80.33|
+|       CSE|           3|     S0006|Student_0006|8.64|     80.0|
+|       ECE|           1|     S0117|Student_0117|9.72|    92.33|
+|       ECE|           2|     S0020|Student_0020|9.38|    85.67|
+|       ECE|           3|     S0004|Student_0004|7.43|    81.67|
+|        IT|           1|     S0179|Student_0179|5.22|    88.67|
+|        IT|           2|     S0099|Student_0099|9.51|     86.0|
+|        IT|           3|     S0171|Student_0171|8.19|    85.33|
+|      MECH|           1|     S0141|Student_0141|7.84|    86.67|
+|      MECH|           2|     S0070|Student_0070|5.63|    84.67|
+|      MECH|           3|     S0061|Student_0061|5.74|     83.0|
+|   UNKNOWN|           1|     S0045|Student_0045| 6.1|    70.33|
++----------+------------+----------+------------+----+---------+
+
+
+======================================================================
+6b. ENHANCEMENTS: TOP-3 COMPANIES AND MONTHLY TREND
+======================================================================
++----+-----------------+-----------------+-----------+------------+--------+------------------+
+|rank|company_name     |job_role         |package_lpa|applications|selected|selection_rate_pct|
++----+-----------------+-----------------+-----------+------------+--------+------------------+
+|1   |Helix Electronics|Embedded Engineer|5.0        |45          |10      |22.22             |
+|2   |Nimbus Cloud     |Cloud Engineer   |8.0        |40          |8       |20.0              |
+|3   |Vertex Motors    |Design Engineer  |4.8        |46          |8       |17.39             |
++----+-----------------+-----------------+-----------+------------+--------+------------------+
+
++-------+------------+--------+-------------------+
+|  month|applications|selected|cumulative_selected|
++-------+------------+--------+-------------------+
+|2026-08|          69|      12|                 12|
+|2026-09|          78|      14|                 26|
+|2026-10|          79|      11|                 37|
+|2026-11|          68|      13|                 50|
++-------+------------+--------+-------------------+
+
+
+======================================================================
+7. WRITE REPORTS
+======================================================================
+wrote output/csv/overall_summary
+wrote output/csv/department_summary
+wrote output/csv/company_summary
+wrote output/csv/top_students_by_dept
+wrote output/csv/data_quality_report
+wrote output/csv/student_profile
+wrote output/csv/applications_enriched
+wrote output/csv/top_n_companies
+wrote output/csv/monthly_trend
+wrote output/csv/students_not_applied
+wrote output/csv/quarantined_applications
+wrote output/parquet/applications_enriched (partitioned by department)

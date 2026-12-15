@@ -1,0 +1,4 @@
+rank,company_name,job_role,package_lpa,applications,selected,selection_rate_pct
+1,Helix Electronics,Embedded Engineer,5.0,45,10,22.22
+2,Nimbus Cloud,Cloud Engineer,8.0,40,8,20.0
+3,Vertex Motors,Design Engineer,4.8,46,8,17.39

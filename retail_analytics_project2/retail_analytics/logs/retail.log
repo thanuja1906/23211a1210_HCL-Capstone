@@ -1,0 +1,29 @@
+2026-12-15 06:47:03,581 | INFO    | retail.loader | products.csv: loaded 30, skipped 0
+2026-12-15 06:47:03,583 | INFO    | retail.loader | products.json: loaded 4, skipped 0
+2026-12-15 06:47:04,027 | INFO    | retail.loader | sales.csv: loaded 700, skipped 0
+2026-12-15 06:47:04,036 | INFO    | retail.loader | sales.json: loaded 15, skipped 0
+2026-12-15 06:47:04,998 | WARNING | retail.loader | products_messy.csv | Row 3: Product P101 already exists.
+2026-12-15 06:47:04,998 | WARNING | retail.loader | products_messy.csv | Row 4: Price is missing.
+2026-12-15 06:47:04,998 | WARNING | retail.loader | products_messy.csv | Row 5: Price must be greater than 0 (got -499).
+2026-12-15 06:47:04,998 | WARNING | retail.loader | products_messy.csv | Row 6: Price 'abc' is not a number.
+2026-12-15 06:47:04,998 | WARNING | retail.loader | products_messy.csv | Row 7: Product name is missing.
+2026-12-15 06:47:04,998 | WARNING | retail.loader | products_messy.csv | Row 8: Product ID 'P 106!' is invalid (letters, digits, - and _ only, max 30).
+2026-12-15 06:47:04,998 | WARNING | retail.loader | products_messy.csv | Row 9: Stock must be at least 0 (got -3).
+2026-12-15 06:47:04,999 | INFO    | retail.loader | products_messy.csv: loaded 2, skipped 7
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 3: Unknown product ID P999.
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 4: Quantity must be at least 1 (got -4).
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 5: Quantity must be at least 1 (got 0).
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 6: Invalid date '2026-13-45' (use YYYY-MM-DD).
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 7: Invalid date 'tomorrow' (use YYYY-MM-DD).
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 8: Sale M0001 already exists.
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 9: Quantity must be a whole number (got 2.5).
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 10: Discount must be between 0 and 100 (got 150).
+2026-12-15 06:47:05,000 | WARNING | retail.loader | sales_messy.csv | Row 11: Date is missing.
+2026-12-15 06:47:05,001 | INFO    | retail.loader | sales_messy.csv: loaded 2, skipped 9
+2026-12-15 06:47:05,001 | ERROR   | retail.loader | nothing.csv: File not found: data/nothing.csv
+2026-12-15 06:47:05,003 | INFO    | retail.db | Sale recorded: S00701 x2 of P001
+2026-12-15 12:21:06,477 | INFO    | retail.loader | products.csv: loaded 30, skipped 0
+2026-12-15 12:21:06,496 | INFO    | retail.loader | products.json: loaded 4, skipped 0
+2026-12-15 12:21:09,923 | INFO    | retail.loader | sales.csv: loaded 700, skipped 0
+2026-12-15 12:21:10,038 | INFO    | retail.loader | sales.json: loaded 15, skipped 0
+2026-12-15 12:22:10,272 | INFO    | retail.db | Product added: 1234

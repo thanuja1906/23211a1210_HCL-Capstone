@@ -1,0 +1,7 @@
+product_id,name,category,price,stock,reorder_level,supplier,reorder_at,shortfall
+P011,Oats 1kg,Grocery,184.99,2,20,Apex Distributors,20,18
+P003,Bluetooth Speaker,Electronics,899.99,9,20,Apex Distributors,20,11
+P026,Skipping Rope,Fitness,534.99,1,10,Northgate Supply,10,9
+P032,Mixed Nuts 500g,Grocery,399.0,6,15,BrightLine Traders,15,9
+P021,Cotton Towel,Home,514.99,3,10,Northgate Supply,10,7
+P005,HDMI Cable,Electronics,244.99,8,10,BrightLine Traders,10,2

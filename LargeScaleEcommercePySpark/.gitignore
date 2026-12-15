@@ -1,0 +1,28 @@
+# Raw datasets
+data/raw/*
+
+# Large processed files
+data/processed/*.parquet
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE files
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated Parquet outputs
+outputs/*.parquet
