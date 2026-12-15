@@ -1,55 +1,138 @@
-# Smart Expense Tracker and Monthly Report
+# Expense Tracker(HCL Capstone 4)
+### Personal Expense Management and Analysis System
 
-Menu-driven personal finance tracker: records income and expenses in SQLite, imports/exports CSV, and produces monthly category-wise summaries and charts.
+A Python-based expense tracking application designed to record, manage, categorize and analyze personal expenses. The application supports transaction management, persistent SQLite storage, CSV-based sample data, expense reporting and automated testing.
 
-**Stack:** Python 3, OOP (dataclass), SQLite, Pandas, Matplotlib, datetime, unittest, logging.
+**Tech Stack:** Python 3 | SQLite | CSV | Matplotlib | Unittest
 
-## Setup and run
-```bash
-pip install pandas matplotlib
-python main.py                 # start the app
-python -m unittest -v test_tracker   # run the tests
+---
+
+## Key Features
+
+- **Expense Management:** Add, view and manage expense transactions.
+- **Transaction Tracking:** Maintain expense records with transaction details.
+- **SQLite Database:** Store expense records persistently.
+- **Expense Categorization:** Organize transactions by category.
+- **Expense Analysis:** Analyze spending patterns and expense summaries.
+- **Report Generation:** Generate visual expense reports.
+- **CSV Support:** Work with sample transaction datasets.
+- **Automated Testing:** Validate application functionality using Python unittest.
+
+---
+
+## Project Report
+
+### Expense Analysis Report
+
+![Expense Analysis Report](report_2026-11.png)
+
+---
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python 3 | Application development |
+| SQLite | Database management |
+| CSV | Transaction data handling |
+| Matplotlib | Report visualization |
+| Unittest | Automated testing |
+
+---
+
+## Project Structure
+
+```text
+expense_tracker/
+│
+├── app.py
+├── main.py
+├── tracker.py
+├── expenses.db
+├── requirements.txt
+├── README.md
+├── sample_transactions.csv
+├── report_2026-11.png
+└── test_tracker.py
 ```
-Quick demo: choose `9` (Import CSV, press Enter for `sample_transactions.csv`), then `6` (report) and `7` (charts, saved as `report_YYYY-MM.png`).
 
-## Menu
-| Option | What it does |
-|---|---|
-| 1 | Add a transaction (date, type, category, amount, description) |
-| 2 | View all transactions |
-| 3 / 4 | Edit / delete by id |
-| 5 / 9 | Export / import CSV (invalid rows are skipped and reported) |
-| 6 | Monthly report: income, expenses, balance, category breakdown |
-| 7 | Charts: category pie + monthly spending trend |
-| 8 | Set monthly budget (warning at 90% and when exceeded) |
+---
 
-## Files
-- `tracker.py` – `Transaction` (validation), `Database` (SQLite + CSV), pure calculation functions, charts
-- `main.py` – menu and error handling
-- `test_tracker.py` – 19 unit tests
-- `sample_transactions.csv` – sample data (last 3 rows are deliberately invalid)
-- `tracker.log` – log of adds/edits/deletes and skipped CSV rows
+## Installation and Setup
 
-## Validation rules
-Date `YYYY-MM-DD`; type `income`/`expense`; category from a fixed list; amount a number > 0.
+### 1. Clone the repository
 
-## Test cases covered
-| Case | Result |
-|---|---|
-| Zero / negative / non-numeric amount | `ValidationError` |
-| Invalid date | `ValidationError` |
-| Unknown category | `ValidationError` |
-| Empty month | zero totals, "no expenses" message, empty chart |
-| Edit / delete non-existent id | `KeyError`, friendly message |
-| CSV with bad rows | good rows imported, bad rows listed with line number |
-| Budget exceeded / near limit | warning message |
+```bash
+git clone https://github.com/thanuja1906/Expense-Tracker.git
+cd Expense-Tracker
+```
 
-## Sample result (November 2026, sample data)
-Income 30000.00, Expenses 19450.00, Balance 10550.00; Rent 41%, Shopping 22%, Food 19%.
+### 2. Install dependencies
 
-## Submission checklist
-- [x] Python code and database (`expenses.db` is created on first run)
-- [x] Sample transaction CSV
-- [x] Monthly report and charts (`report_2026-11.png`)
-- [x] Test cases and user instructions
-- [ ] Add your own screenshots of the menu and report
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the application
+
+Main application:
+
+```bash
+python main.py
+```
+
+Alternative application interface:
+
+```bash
+python app.py
+```
+
+### 4. Run unit tests
+
+```bash
+python -m unittest -v
+```
+
+---
+
+## Sample Dataset
+
+The project includes `sample_transactions.csv` for working with sample expense records.
+
+The SQLite database `expenses.db` provides persistent storage for transaction information.
+
+---
+
+## Testing
+
+Automated tests are implemented in `test_tracker.py`.
+
+Run the tests using:
+
+```bash
+python -m unittest -v
+```
+
+---
+
+## Future Enhancements
+
+- Monthly and yearly expense comparisons.
+- Budget management and spending limits.
+- Interactive expense dashboards.
+- Category-wise spending visualizations.
+- CSV and PDF report exports.
+
+---
+
+## Author
+
+**Thanuja Apuri**
+
+- GitHub: [@thanuja1906](https://github.com/thanuja1906)
+- LinkedIn: [Thanuja Apuri](https://www.linkedin.com/in/thanuja-apuri/)
+
+---
+
+*Developed as a Python-based Expense Tracker project.*
+'@ | Set-Content README.md -Encoding UTF8
