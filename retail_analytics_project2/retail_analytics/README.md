@@ -1,81 +1,294 @@
-# Retail Sales and Inventory Analysis (HCL Capstone Project 2)
+# Retail Sales and Inventory Analysis
+### HCL Capstone Project 2
 
-A small retail analysis tool that loads product and sales data from **CSV or JSON**, validates it, stores the valid
-records in **SQLite**, and produces sales summaries, best-seller rankings, monthly revenue, low-stock alerts, charts and a
-report. It comes as a **menu-driven application** and a **Streamlit interface**. All data is synthetic.
+An end-to-end retail sales and inventory analytics application built using Python, SQLite, Pandas and Streamlit.
 
-## Quick start
+The system imports product and sales records from CSV and JSON files, validates data, stores valid records in SQLite, and generates business insights through sales summaries, best-seller rankings, monthly revenue analysis, inventory alerts, charts and reports.
+
+Available through both a menu-driven CLI application and an interactive Streamlit web interface.
+
+**Tech Stack:** Python 3 | OOP | SQLite | Pandas | Streamlit | Matplotlib | CSV | JSON | Unittest
+
+All included datasets are synthetic.
+
+---
+
+## Key Features
+
+- **Product Management:** Add, search, update and manage product records.
+- **Sales Management:** Record sales and automatically update available inventory.
+- **CSV & JSON Import:** Load product and sales datasets in multiple formats.
+- **Data Validation:** Validate product IDs, quantities, prices, dates and other fields.
+- **Error Handling:** Skip invalid records while retaining valid records and logging errors.
+- **Sales Analytics:** Calculate total sales, revenue and product-wise performance.
+- **Top-Selling Products:** Identify best-selling products based on sales data.
+- **Monthly Revenue Analysis:** Analyze monthly revenue, including months with zero sales.
+- **Inventory Monitoring:** Identify products below their reorder levels.
+- **Data Visualization:** Generate monthly sales and top-product charts.
+- **Report Generation:** Produce Markdown sales and inventory reports.
+- **Logging:** Maintain processing and validation logs.
+- **Dual Interface:** Use the application through CLI or Streamlit.
+- **Automated Testing:** 45 unit tests covering core functionality and edge cases.
+
+---
+
+## Application Screenshots
+
+### 1. Streamlit Web Application
+
+**Dashboard**
+
+![Retail Dashboard](screenshots/ui_01_dashboard.png)
+
+**Product Management**
+
+![Product Management](screenshots/ui_02_products.png)
+
+
+**Data Import and Validation Errors**
+
+![Import Errors](screenshots/ui_05_import_errors.png)
+
+
+### 2. Analytics and Visualizations
+
+**Monthly Sales Analysis**
+
+![Monthly Sales](charts/monthly_sales.png)
+
+
+
+### 3. Command-Line Application
+
+**Sales and Inventory Analysis**
+
+![CLI Analysis](screenshots/cli_1_analysis.png)
+
+
+### 4. Logging and Testing
+
+**45 Unit Tests Passing**
+
+![Test Results](screenshots/tests_passing.png)
+
+---
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python 3 | Application development |
+| Object-Oriented Programming | Product and Sale models |
+| SQLite | Persistent database storage |
+| Pandas | Data processing and business analytics |
+| Streamlit | Interactive web application |
+| Matplotlib | Charts and visualization |
+| CSV | Structured data import and export |
+| JSON | Alternative data import format |
+| Unittest | Automated testing |
+| Python Logging | Error and event tracking |
+
+---
+
+## Project Structure
+
+```text
+retail_analytics/
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── charts/
+│   ├── monthly_sales.png
+│   └── top_products.png
+│
+├── data/
+│   ├── products.csv
+│   ├── products.json
+│   ├── products_messy.csv
+│   ├── sales.csv
+│   ├── sales.json
+│   └── sales_messy.csv
+│
+├── logs/
+│   └── retail.log
+│
+├── reports/
+│   ├── low_stock.csv
+│   └── sales_inventory_report.md
+│
+├── screenshots/
+│   ├── cli_1_analysis.png
+│   ├── cli_2_error_handling.png
+│   ├── log_excerpt.png
+│   ├── tests_passing.png
+│   ├── ui_01_dashboard.png
+│   ├── ui_02_products.png
+│   ├── ui_03_sales.png
+│   ├── ui_04_inventory.png
+│   ├── ui_05_import_errors.png
+│   └── ui_06_log.png
+│
+├── analytics.py
+├── charts.py
+├── data_loader.py
+├── generate_sample.py
+├── logging_config.py
+├── main.py
+├── models.py
+├── report.py
+├── repository.py
+├── schema.sql
+├── setup_demo.py
+├── streamlit_app.py
+├── retail.db
+├── requirements.txt
+│
+├── test_analytics.py
+├── test_loader.py
+├── test_logging.py
+├── test_models.py
+├── test_repository.py
+└── test_results.txt
 ```
+
+---
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/thanuja1906/Retail-Analytics-System.git
+cd Retail-Analytics-System
+```
+
+### 2. Install dependencies
+
+```bash
 pip install -r requirements.txt
-python setup_demo.py                 # creates retail.db and loads the clean sample files (optional)
-
-python main.py                       # menu application
-streamlit run streamlit_app.py       # web interface (same database and log)
-
-python -m unittest -v                # 45 unit tests
 ```
-Without `setup_demo.py`, start the app and load the files yourself (menu 1 and 2, or the Import Data page):
-`data/products.csv`, `data/products.json`, `data/sales.csv`, `data/sales.json`.
-To see error handling, load the two *messy* files: `data/products_messy.csv`, `data/sales_messy.csv`.
 
-## Brief requirements -> where
-| Requirement | Implementation |
-|---|---|
-| Product and Sale classes | `models.py` (validation happens in the constructors) |
-| Load CSV / JSON | `data_loader.py` (CSV, JSON list, or JSON object holding one list) |
-| Validate IDs, quantities, prices, dates; handle malformed records | `models.py` validators; bad rows are skipped, reported and logged, good rows are kept |
-| Store valid records in SQLite; search / update | `repository.py`, `schema.sql` |
-| Total sales, revenue by product, monthly revenue, top sellers | `analytics.py` (Pandas) |
-| Low stock below a user-defined reorder level | `analytics.low_stock` - menu 11, Inventory page |
-| Charts: monthly sales, top products | `charts.py` (Matplotlib) |
-| Log processing errors | `logging_config.py` -> `logs/retail.log` |
-| Optional: discount calculation | `discount_pct` on every sale; revenue = qty x price x (1 - discount) |
-| Optional: supplier details | `supplier` column, searchable |
-| Optional: CSV export of low-stock products | menu 13 -> `reports/low_stock.csv`, download button in the web UI |
+### 3. Initialize the demo database
 
-## Business rules (assumptions you can change)
-- **Low stock** means `stock < reorder level` (strictly below). Leave the level blank to use each product's own level,
-  or type one level to apply to all products.
-- Revenue uses the **unit price recorded on the sale** (so later price changes do not rewrite history),
-  falling back to the product's current price when the file has no price.
-- **Historical sales imported from files do not change stock** (the product file already holds current stock).
-  A sale recorded in the app **does** reduce stock and is refused if there is not enough.
-- A product that already has sales cannot be deleted.
-- Dates may be `YYYY-MM-DD`, `DD-MM-YYYY` or `DD/MM/YYYY`; they are stored as `YYYY-MM-DD`.
-- Monthly revenue lists **every month in the range**, so a month with no sales appears with 0.
+```bash
+python setup_demo.py
+```
 
-## Test cases from the brief
-| Case | Behaviour | Test |
+This creates the SQLite database and loads the included clean sample product and sales datasets.
+
+This step is optional if you want to import the files manually through the application.
+
+### 4. Run the CLI application
+
+```bash
+python main.py
+```
+
+### 5. Run the Streamlit application
+
+```bash
+streamlit run streamlit_app.py
+```
+
+---
+
+## Sample Datasets
+
+The project includes clean and intentionally messy datasets to demonstrate data validation and error handling.
+
+| Dataset | Format | Purpose |
 |---|---|---|
-| Unknown product ID | sale skipped, logged | `test_repository.test_unknown_product_id_in_sale`, `test_loader.test_sales_problem_rows` |
-| Negative quantity | rejected ("Quantity must be at least 1") | `test_models.test_negative_and_zero_quantity_rejected` |
-| Invalid date | rejected (`2026-13-45`, `tomorrow`, `2026-02-30`, blank) | `test_models.test_invalid_dates_rejected` |
-| Duplicate product | second one skipped, original untouched | `test_repository.test_duplicate_product_rejected`, `test_loader.test_good_and_bad_product_rows` |
-| Missing price | rejected ("Price is missing") | `test_models.test_missing_price_rejected` |
-| No sales for a month | shown as 0 in tables and marked "no sales" in the chart | `test_analytics.test_monthly_revenue_fills_month_with_no_sales` |
+| products.csv | CSV | Clean product records |
+| products.json | JSON | Clean product records |
+| sales.csv | CSV | Clean sales records |
+| sales.json | JSON | Clean sales records |
+| products_messy.csv | CSV | Invalid product records |
+| sales_messy.csv | CSV | Invalid sales records |
 
-Also covered: invalid JSON, empty / header-only / missing / wrong-type files, missing columns, oversell protection,
-duplicate sale IDs, discount range, update validation (a failed update changes nothing), empty-data analytics,
-and the log file itself.
+Valid records are stored in SQLite, while invalid records are reported and logged.
 
-## Files
-| File | Purpose |
+---
+
+## Business Rules
+
+- Low stock is defined as stock strictly below the reorder level.
+- Revenue is calculated using the unit price recorded at the time of sale, falling back to the current product price when needed.
+- Historical sales imports do not modify current stock.
+- Sales recorded through the application reduce available stock.
+- Sales are rejected when requested quantities exceed available stock.
+- Products with existing sales cannot be deleted.
+- Supported date formats include YYYY-MM-DD, DD-MM-YYYY and DD/MM/YYYY.
+- Monthly revenue reports include months with zero sales.
+
+---
+
+## Database Design
+
+The application uses SQLite for persistent storage.
+
+Database functionality includes:
+
+- Product record management.
+- Sales transaction storage.
+- Product and sale validation.
+- Search and update operations.
+- Stock availability checks.
+- Database constraints for data integrity.
+
+The database schema is maintained in `schema.sql`.
+
+---
+
+## Testing
+
+The project contains **45 automated unit tests** implemented using Python's `unittest` framework.
+
+Run the test suite:
+
+```bash
+python -m unittest -v
+```
+
+Testing covers:
+
+- Product and Sale model validation.
+- Invalid quantities and prices.
+- Date validation.
+- Duplicate product handling.
+- Unknown product IDs in sales.
+- CSV and JSON loading.
+- Malformed and missing files.
+- SQLite repository operations.
+- Inventory and overselling protection.
+- Monthly revenue calculations.
+- Empty-data analytics.
+- Logging and error handling.
+
+---
+
+## Generated Outputs
+
+The project generates several useful business outputs:
+
+| Output | Description |
 |---|---|
-| models.py | `Product`, `Sale`, validators |
-| repository.py, schema.sql | SQLite storage and the database creation script |
-| data_loader.py | CSV/JSON import with row-level error reports |
-| analytics.py | Pandas calculations |
-| charts.py | Matplotlib charts |
-| report.py | Markdown sales and inventory report |
-| logging_config.py | Log setup (`logs/retail.log`) |
-| main.py / streamlit_app.py | Menu application / web interface |
-| setup_demo.py, generate_sample.py | Demo database / regenerate `data/` |
-| data/ | Clean and messy sample files (CSV + JSON) |
-| reports/, charts/, logs/ | Sample outputs from a real run |
-| screenshots/ | Menu app, web UI, log and test output |
-| test_*.py | 45 unit tests |
+| `charts/monthly_sales.png` | Monthly revenue visualization |
+| `charts/top_products.png` | Top-selling product visualization |
+| `reports/low_stock.csv` | Low-stock product export |
+| `reports/sales_inventory_report.md` | Sales and inventory report |
+| `logs/retail.log` | Application processing and error logs |
 
-## Menu application
-Options: 1 load products, 2 load sales, 3 add product, 4 search, 5 update, 6 record a sale, 7 view products,
-8 sales summary, 9 top sellers, 10 monthly revenue, 11 low-stock alert, 12 save charts, 13 report + low-stock CSV.
-Type `cancel` at any prompt to abort.
+---
+
+## Author
+
+**Thanuja Apuri**
+
+- GitHub: [@thanuja1906](https://github.com/thanuja1906)
+- LinkedIn: [Thanuja Apuri](https://www.linkedin.com/in/thanuja-apuri/)
+
+---
+
+*Developed as part of HCL Capstone Project 2.*
+'@ | Set-Content README.md -Encoding UTF8
